@@ -1,0 +1,127 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* LIVE WALLPAPER BACKGROUND */
+  body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #ffffff;
+    background: linear-gradient(
+      120deg,
+      #0b0f1a,
+      #141a2e,
+      #0b0f1a
+    );
+    background-size: 300% 300%;
+    animation: backgroundMove 18s ease infinite;
+  }
+  
+  @keyframes backgroundMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    letter-spacing: 0.2em;
+  }
+  
+  .nav-links a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #ffffff;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+  }
+  
+  .nav-links a:hover {
+    opacity: 1;
+  }
+  
+  /* HERO SECTION */
+  .hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 8%;
+  }
+  
+  .hero-title {
+    font-size: clamp(3rem, 8vw, 6rem);
+    letter-spacing: 0.15em;
+  }
+  
+  .hero-tagline {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    opacity: 0.8;
+  }
+  
+  /* MISSION */
+  .mission {
+    padding: 100px 20%;
+    text-align: center;
+    font-size: 1.1rem;
+    opacity: 0.85;
+  }
+  
+  /* PROFILES */
+  .profiles {
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+  }
+  
+  .profile-card {
+    text-align: center;
+    transition: transform 0.4s ease;
+  }
+  
+  .profile-card:hover {
+    transform: translateY(-12px);
+  }
+  
+  .profile-card img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .profile-card h3 {
+    letter-spacing: 0.05em;
+  }
+  
+  .profile-card p {
+    opacity: 0.7;
+    margin-top: 8px;
+  }
+/* FULLSCREEN BACKGROUND VIDEO */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.5;
+  pointer-events: none;
+}
+  
